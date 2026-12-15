@@ -15,11 +15,12 @@ body {
 .hero h1 { margin: 0 0 0.25rem; font-size: 2.5rem; }
 .tagline { font-size: 1.1rem; margin: 0.25rem 0; }
 .location { color: #9ca3af; margin: 0.25rem 0 1rem; }
-.intro { max-width: 620px; margin: 0 auto 1rem; }
+.intro { max-width: 680px; margin: 0 auto 1rem; }
 .links a, #contact a { color: #60a5fa; margin: 0 0.5rem; }
 main { max-width: 900px; margin: 0 auto; padding: 1rem 1.5rem 3rem; }
 section { margin-top: 2.5rem; }
 h2 { border-bottom: 2px solid #e5e7eb; padding-bottom: 0.4rem; }
+.section-intro { color: #4b5563; }
 .grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -46,4 +47,4 @@ h2 { border-bottom: 2px solid #e5e7eb; padding-bottom: 0.4rem; }
 }
 .timeline { padding-left: 1.25rem; }
 .timeline li { margin-bottom: 1.25rem; }
-footer { text-align: center; color: #6b7280; padding: 1.5rem; font-size: 0.9rem; }
+footer { text-align: center; color: #6b5563; padding: 1.5rem; font-size: 0.9rem; }

@@ -47,4 +47,13 @@ h2 { border-bottom: 2px solid #e5e7eb; padding-bottom: 0.4rem; }
 }
 .timeline { padding-left: 1.25rem; }
 .timeline li { margin-bottom: 1.25rem; }
-footer { text-align: center; color: #6b5563; padding: 1.5rem; font-size: 0.9rem; }
+footer { text-align: center; color: #4b5563; padding: 1.5rem; font-size: 0.9rem; }
+.skip { position: absolute; left: -9999px; top: 0; background: #fff; color: #111827; padding: 0.5rem 1rem; z-index: 10; }
+.skip:focus { left: 0.5rem; top: 0.5rem; }
+a:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; border-radius: 2px; }
+.card code { background: #f3f4f6; padding: 0.05rem 0.3rem; border-radius: 4px; font-size: 0.9em; }
+@media (max-width: 480px) {
+  .hero { padding: 2rem 1rem; }
+  .hero h1 { font-size: 2rem; }
+  .links a { display: inline-block; margin: 0.25rem 0.5rem; }
+}
